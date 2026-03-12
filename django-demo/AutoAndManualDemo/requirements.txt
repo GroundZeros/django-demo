@@ -1,0 +1,6 @@
+django
+requests
+opentelemetry-sdk
+opentelemetry-instrumentation-django
+opentelemetry-exporter-otlp
+grpcio
